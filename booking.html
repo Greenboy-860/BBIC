@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/x-icon" href="/img/Untitled design.png" class="icon">
+</head>
+
+<body>
+    <header class="nav">
+        <div class="logo">
+            <img src="./img/logo.jpg" alt="BBIC logo">
+        </div>
+        <div class="link-list">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="catalog.html">Catalog</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li class="cta-btn"><a href="booking.html" class="act">Book Now</a></li>
+            </ul>
+        </div>
+        <div class="hamburger" onclick="hamburgerToggle(this)">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+        </div>
+    </header>
+    <main class="booking">
+        <div class="container booking-form">
+            <h1>Book Your Gear with BBIC</h1>
+            <p>Affordable and flexible equipment rentals for every project. Choose from a wide range of cameras, lenses,
+                lighting, and accessories for hassle-free creative experiences.</p>
+
+            <form id="whatsappBooking">
+                <!-- Customer Info -->
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter Your Fullname..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="duration">Rental Duration</label>
+                    <input type="date" id="start" name="start"> to
+                    <input type="date" id="end" name="end">
+                </div>
+
+
+                <h1>Select Equipment Needed</h1>
+                <!-- Cameras -->
+                <h2>Cameras <i class="fa-solid fa-chevron-down"></i></h2>
+                <div class="checkbox-group">
+
+                    <label><input type="checkbox" name="equipment[]" value="Sony A74 with lens"> Sony A74 with lens -
+                        40k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Sony A7s3"> Sony A7s3 - 40k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Sony A73 with lens"> Sony A73 with lens -
+                        30k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Sony A7s2 with lens"> Sony A7s2 with lens -
+                        27k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Canon 5d Mark IV"> Canon 5d Mark IV -
+                        20k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Canon 5d Mark III NEW"> Canon 5d Mark III
+                        NEW - 15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Canon EOS R6 with adapter"> Canon EOS R6
+                        with Adapter - 35k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Lumix GH5 with lens"> Lumix GH5 with lens -
+                        15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Lumix GH4 with lens"> Lumix GH4 with lens -
+                        13k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Sony FX3"> Sony FX3 - 60k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Sony FX30"> Sony FX30 - 30k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Sony FS5 with lens"> Sony FS5 with lens -
+                        30k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Sony FS100 with lens"> Sony FS100 with lens
+                        - 15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Sony AX1"> Sony AX1 - 20k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="BMPCC 4k with lens"> BMPCC 4k with lens -
+                        30k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="BMPCC 6k with lens"> BMPCC 6k with lens -
+                        35k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Red Scarlet"> Red Scarlet with regular
+                        lenses - 45k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Red Dragon"> Red Dragon with regular lenses
+                        - 55k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Red Gemini"> Red Gemini - 70k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Canon 5d Mark III NEW 2"> Canon 5d Mark III
+                        NEW - 15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Canon 5d Mark III"> Canon 5d Mark III -
+                        13k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Canon 6d"> Canon 6d - 14k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Canon 70d with lens"> Canon 70d with lens -
+                        15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Nikon D610"> Nikon D610 - 10k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Nikon D750"> Nikon D750 - 15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="JVC GY-HM850"> JVC GY-HM850 - 15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="JVC GY-HM200"> JVC GY-HM200 - 15k</label>
+
+                </div>
+
+
+                <!-- Lenses -->
+                <h2>Canon EF Lenses <i class="fa-solid fa-chevron-down"></i></h2>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="equipment[]" value="24mm"> 24mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="35mm"> 35mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="50mm"> 50mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="85mm"> 85mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="70–200mm"> 70–200mm - 20k</label>
+                    <label><input type="checkbox" name="equipment[]" value="24–70mm"> 24–70mm - 15k</label>
+                    <label><input type="checkbox" name="equipment[]" value="17–70mm"> 17–70mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="24–105mm"> 24–105mm - 13k–14k</label>
+                    <label><input type="checkbox" name="equipment[]" value="18–35mm"> 18–35mm - 15k</label>
+                    <label><input type="checkbox" name="equipment[]" value="28–80mm"> 28–80mm - 8k</label>
+                    <label><input type="checkbox" name="equipment[]" value="R 24–105mm"> R 24–105mm - 15k</label>
+                    <label><input type="checkbox" name="equipment[]" value="EF–EOS M Converter"> EF–EOS M Converter -
+                        5k</label>
+                    <label><input type="checkbox" name="equipment[]" value="EF–EOS RF Converter"> EF–EOS RF Converter -
+                        5k</label>
+                </div>
+
+
+                <h2>Sony E-Mount Lenses <i class="fa-solid fa-chevron-down"></i></h2>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="equipment[]" value="12mm"> 12mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="20mm"> 20mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="Viltrox 35mm"> Viltrox 35mm - 20k</label>
+                    <label><input type="checkbox" name="equipment[]" value="Sigma 30mm"> Sigma 30mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="Sony E 50mm"> Sony E 50mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="50mm"> 50mm - 15k</label>
+                    <label><input type="checkbox" name="equipment[]" value="55mm"> 55mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="35mm Sigma"> 35mm Sigma - 20k</label>
+                    <label><input type="checkbox" name="equipment[]" value="28–75mm"> 28–75mm - 15k</label>
+                    <label><input type="checkbox" name="equipment[]" value="28–75mm G2"> 28–75mm G2 - 20k</label>
+                    <label><input type="checkbox" name="equipment[]" value="Sigma 24–70 DG"> Sigma 24–70 DG -
+                        20k</label>
+                    <label><input type="checkbox" name="equipment[]" value="Sigma 24–70 DGII"> Sigma 24–70 DGII -
+                        25k</label>
+                    <label><input type="checkbox" name="equipment[]" value="GM 18–105mm"> GM 18–105mm - 15k</label>
+                    <label><input type="checkbox" name="equipment[]" value="GM 24–70mm"> GM 24–70mm - 30k</label>
+                    <label><input type="checkbox" name="equipment[]" value="GM 16–35mm"> GM 16–35mm - 30k</label>
+                    <label><input type="checkbox" name="equipment[]" value="GM 70–200mm"> GM 70–200mm - 30k</label>
+                    <label><input type="checkbox" name="equipment[]" value="17–70mm Sony"> 17–70mm - 15k</label>
+                    <label><input type="checkbox" name="equipment[]" value="24–70mm Sony"> 24–70mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="28–70mm Sony"> 28–70mm - 10k</label>
+                    <label><input type="checkbox" name="equipment[]" value="70–180mm"> 70–180mm - 20k</label>
+                </div>
+
+
+                <h2>Cinema Lenses <i class="fa-solid fa-chevron-down"></i></h2>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="equipment[]" value="Rokinon Normal Set"> Normal Rokinon Set -
+                        25k</label>
+                    <label><input type="checkbox" name="equipment[]" value="Rokinon Special Performance"> Rokinon
+                        Special Performance - 40k</label>
+                    <label><input type="checkbox" name="equipment[]" value="Rokinon Xeen"> Rokinon Xeen -
+                        60k</label>
+                </div>
+
+                <!-- Lights -->
+                <h2>Lights <i class="fa-solid fa-chevron-down"></i></h2>
+                <div class="checkbox-group">
+
+                    <label><input type="checkbox" name="equipment[]" value="AD600"> AD600 - 10k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Big LED"> Big LED - 7k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Small LED"> Small LED - 4k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="RGB Light"> RGB Light - 10k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="GVM 80W"> GVM 80W - 7k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Ulanzi 120W"> Ulanzi 120W - 10k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Aputure 200W"> Aputure 200W - 15k (Under
+                        Repair)</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Ulanzi 200W"> Ulanzi 200W - 12k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Godox AD200W"> Godox AD200W - 10k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="K&F Concept 60W"> K&F Concept PL-60W -
+                        7k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Aputure 300d MkII"> Aputure 300d MkII -
+                        20k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Aputure 600D Pro"> Aputure 600D Pro -
+                        30k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Falconeyes 24TDXII"> Falconeyes 24TDXII -
+                        20k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Fresnel 650W"> Fresnel 650W - 5k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Softbox"> Softbox - 5k</label>
+
+                </div>
+
+
+                <!-- Camera Support -->
+                <h2>Camera Support <i class="fa-solid fa-chevron-down"></i></h2>
+                <div class="checkbox-group">
+
+                    <label><input type="checkbox" name="equipment[]" value="Phone Gimbal"> Phone Gimbal - 10k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Zhiyun Crane 3S"> Zhiyun Crane 3S -
+                        20k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Zhiyun Crane 2"> Zhiyun Crane 2 -
+                        15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Professional Slider"> Professional Slider -
+                        15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Zhiyun Weebill S"> Zhiyun Weebill S -
+                        15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Zhiyun Weebill 2"> Zhiyun Weebill 2 (Under
+                        Repair)</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Zhiyun Weebill 3"> Zhiyun Weebill 3 (Under
+                        Repair)</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Zhiyun Crane V2"> Zhiyun Crane V2 -
+                        10k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Ronin M"> Ronin M - 25k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Ronin MX"> Ronin MX - 25k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Ronin 1 (for RED)"> Ronin 1 (for RED) -
+                        35k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Ronin SC"> Ronin SC - 15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Ronin SC 2"> Ronin SC 2 - 20k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Ronin RS3 Mini"> Ronin RS3 Mini (Under
+                        Repair)</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Ronin RS4 Mini Combo"> Ronin RS4 Mini Combo
+                        - 20k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Tripod"> Tripod - 5k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Steadicam Zephyr Vest"> Steadicam Zephyr
+                        Vest - 30k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Professional 40ft crane"> Professional 40ft
+                        Crane - 100k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Smoke Machine"> Smoke Machine - 15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Haze Machine"> Haze Machine - 30k</label>
+
+                </div>
+
+
+                <h2>Video Streaming Accessories <i class="fa-solid fa-chevron-down"></i></h2>
+                <div class="checkbox-group">
+
+                    <label><input type="checkbox" name="equipment[]" value="Wireless Video System"> Wireless Video
+                        System - 15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="SDI/HDMI Converter"> SDI/HDMI Converter -
+                        5k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="HDMI Capture Card"> HDMI Capture Card -
+                        2k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="SlingStudio Hub with CameraLink">
+                        SlingStudio Hub with CameraLink - 30k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="AV Matrix 6CH Mixer"> AV Matrix 6CH Mixer -
+                        30k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="AV Matrix 4CH Mixer"> AV Matrix 4CH Mixer -
+                        20k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Feelworld L4 Pro"> Feelworld L4 Pro -
+                        20k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Feelworld L2 Pro"> Feelworld L2 Pro -
+                        15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Atem Mini Pro"> Atem Mini Pro (Under
+                        Repair)</label>
+
+                </div>
+
+
+                <!-- Audio Equipment -->
+                <h2>Audio Equipment <i class="fa-solid fa-chevron-down"></i></h2>
+                <p>Deliver crisp, professional-quality sound for any production with our range of reliable audio tools.
+                </p>
+
+                <div class="checkbox-group">
+
+                    <label><input type="checkbox" name="equipment[]" value="Rode Wireless GO II"> Rode Wireless GO II -
+                        10k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Hollyland Lark Mic 2"> Hollyland Lark Mic 2
+                        - 5k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Sennheiser Wireless Mic Set"> Sennheiser
+                        Wireless Mic Set - 15k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Synco X Talk 9"> Synco X Talk 9 -
+                        70k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Shotgun Mic with Boom Pole"> Shotgun Mic
+                        with Boom Pole - 7k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Zoom H6 Recorder"> Zoom H6 Recorder -
+                        12k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Tascam DR-100 MK III"> Tascam DR-100 MK III
+                        - 5k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Lapel Mic"> Lapel Mic - 3k</label>
+
+                    <label><input type="checkbox" name="equipment[]" value="Sound Mixer"> Sound Mixer - 20k</label>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="notes">Notes</label>
+                    <textarea id="notes" name="notes">Additional Message...</textarea>
+                </div>
+
+                <div class="form-group">
+                    <input type="submit" value="Submit Booking">
+                </div>
+            </form>
+        </div>
+
+    </main>
+
+    <section class="final-cta-2 container">
+        <h3>Almost Done — Secure Your Booking!</h3>
+        <p>
+            You’ve selected your gear and filled in your details.
+            Click below to confirm your booking and our BBIC team will be in touch to finalize everything.
+            Let’s get your project rolling!
+        </p>
+
+        <div class="cta-buttons">
+            <!-- Submit booking button (linked to your form JS) -->
+            <button type="submit" form="whatsappBooking" class="primary-btn">
+                Confirm Booking <i class="fa-solid fa-check-circle"></i>
+            </button>
+
+            <!-- Optional direct WhatsApp link -->
+            <a href="https://wa.me/2348053354470" target="_blank" class="secondary-btn">
+                Chat with Us on WhatsApp <i class="fa-brands fa-whatsapp"></i>
+            </a>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Logo & Description -->
+            <div class="footer-section">
+                <img src="./img/logo no text.jpeg" alt="HealthConnect24x7 Logo" class="logo">
+            </div>
+
+            <!-- Contact Us -->
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-location-dot"></i> 11 Adu Close, Poly-Eleyele Rd, <br>Ibadan, Nigeria</p>
+                <p><i class="fa-solid fa-envelope"></i> belitola@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i> 08053354470, 08033580447</p>
+            </div>
+
+            <!-- Helpful Links -->
+            <div class="footer-section">
+                <h3>Helpful Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="catalog.html">Catalog</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+
+
+    </footer>
+
+    </main>
+    <script>
+        function hamburgerToggle(x) {
+            x.classList.toggle("change");
+            const linkList = document.querySelector(".link-list");
+            if (linkList.style.display == "block") {
+                linkList.style.display = "none"
+            } else {
+                linkList.style.display = "block"
+            }
+
+        }
+    </script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+    <link rel="icon" type="image/x-icon" href="/img/Untitled design.png" class="icon">
+</head>
+
+<body>
+    <header class="nav">
+        <div class="logo">
+            <img src="./img/logo.jpg" alt="BBIC logo">
+        </div>
+        <div class="link-list">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="catalog.html">Catalog</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li class="cta-btn"><a href="booking.html">Book Now</a></li>
+            </ul>
+        </div>
+        <div class="hamburger" onclick="hamburgerToggle(this)">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+        </div>
+    </header>
+    <main>
+        <div class="hero-4">
+            <h1>Contact Us</h1>
+        </div>
+        <div class="contact">
+            <div>
+                <h2>Direct Contact</h2>
+                <div class="contact-inner">
+                    <span><i class="fa-solid fa-location-dot"></i>
+                        <h3>Office Address</h3>
+                        <p> 11 Adu Close, Poly-Eleyele Rd, <br>Ibadan, Nigeria</p>
+                    </span>
+                    <span><i class="fa-solid fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p>08053354470, 08033580447</p>
+                    </span>
+                    <span><i class="fa-solid fa-envelope"></i>
+                        <h3>E-mail</h3>
+                        <p>belitola@gmail.com</p>
+                    </span>
+                    <span>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <h3>Whatsapp</h3>
+                        <p>08053354470, 08033580447</p>
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="contact-form">
+                <h3>Get in <span>Touch</span></h3>
+                <p>Whether you’re ready to book equipment, need help choosing the right gear, or just want to ask a few
+                    questions, our team is here to assist.</p>
+                <label for="">Full Name </label>
+                <input type="text" id="name" name="name" placeholder="Enter Your Fullname..." required>
+                <label for="">Phone Number</label>
+                <input type="number" id="phone-no" name="phone-no" required placeholder="+234 801 122 3344">
+                <label for="">Messages</label>
+                <textarea id="notes" name="notes">Message...</textarea>
+                <input type="submit" value="Submit Booking" placeholder="Phone Number" class="primary-btn">
+
+
+            </div>
+        </div>
+        </div>
+        <div class="quick-link">
+            <li class="quick-li"><a href="catalog.html">View Our Packages</a></li>
+            <li class="quick-li"><a href="service.html">Explore Our Work</a></li>
+            <li class="quick-li"><a href="faq.html">Read FAQs</a></li>
+        </div>
+        <iframe class=" maps"
+            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1978.2016556579895!2d3.872064538197593!3d7.4205386578958645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zN8KwMjUnMTMuOSJOIDPCsDUyJzI0LjEiRQ!5e0!3m2!1sen!2sng!4v1758738910096!5m2!1sen!2sng"
+            width="600" height="600" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </main>
+    <section class="final-cta ">
+        <div class="container">
+            <h3>Ready to Rent Your Gear?</h3>
+            <p>
+                Start your creative project today with BBIC’s premium equipment.
+                Browse our full catalog or contact our team to check availability,
+                discuss your needs, or get personalized recommendations.
+                Let’s make your vision a reality!
+            </p>
+            <a href="booking.html" class="primary-btn">
+                Explore Our Catalog <i class="fa-solid fa-book-open"></i>
+            </a>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Logo & Description -->
+            <div class="footer-section">
+                <img src="./img/logo no text.jpeg" alt="HealthConnect24x7 Logo" class="logo">
+            </div>
+
+            <!-- Contact Us -->
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-location-dot"></i> 11 Adu Close, Poly-Eleyele Rd, <br>Ibadan, Nigeria</p>
+                <p><i class="fa-solid fa-envelope"></i> belitola@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i> 08053354470, 08033580447</p>
+            </div>
+
+            <!-- Helpful Links -->
+            <div class="footer-section">
+                <h3>Helpful Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="catalog.html">Catalog</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+
+
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
