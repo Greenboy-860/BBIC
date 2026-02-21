@@ -1299,7 +1299,7 @@
        width: 100%;
        height: 84px;
        display: -webkit-box;
-       -webkit-line-clamp: 3;
+       -webkit-line-clam: 3;
        -webkit-box-orient: vertical;
        /* text-overflow: ellipsis; */
        overflow: hidden;
@@ -1388,6 +1388,7 @@
        height: 75vh;
         padding-top: 110px;
         transform: translateY(5.9rem);
+        padding-bottom: 3rem;
     }
 
     .hero img {
@@ -1449,4 +1450,10 @@
       opacity: 1;
       scale: 1;
    }
+ }
+ @media (max-width: 375px) {
+   .mission-inner div {
+   font-size: 10rem;
+ }
+
  }
